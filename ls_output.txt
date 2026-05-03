@@ -1,0 +1,26 @@
+total 120
+drwxr-xr-x 15 jules root   4096 May  3 05:28 .
+drwxr-xr-x  1 root  root   4096 May  2 06:47 ..
+drwxrwxr-x  5 jules jules  4096 May  3 05:16 .dart_tool
+-rw-rw-r--  1 jules jules  5637 May  3 05:11 .flutter-plugins-dependencies
+drwxrwxr-x  7 jules jules  4096 May  3 05:28 .git
+-rw-rw-r--  1 jules jules   703 May  3 05:09 .gitignore
+drwxrwxr-x  4 jules jules  4096 May  3 05:09 .idea
+-rw-rw-r--  1 jules jules  1706 May  3 05:09 .metadata
+-rw-rw-r--  1 jules jules    16 May  2 06:47 README.md
+-rw-rw-r--  1 jules jules  1420 May  3 05:09 analysis_options.yaml
+drwxrwxr-x  6 jules jules  4096 May  3 05:18 android
+drwxrwxr-x  3 jules jules  4096 May  3 05:08 assets
+drwxrwxr-x 11 jules jules  4096 May  3 05:19 build
+-rw-rw-r--  1 jules jules  1757 May  3 05:19 build_output.log
+drwxrwxr-x  7 jules jules  4096 May  3 05:09 ios
+drwxrwxr-x  6 jules jules  4096 May  3 05:09 lib
+drwxrwxr-x  4 jules jules  4096 May  3 05:09 linux
+-rw-rw-r--  1 jules jules     0 May  3 05:28 ls_output.txt
+drwxrwxr-x  7 jules jules  4096 May  3 05:09 macos
+-rw-rw-r--  1 jules jules 21416 May  3 05:11 pubspec.lock
+-rw-rw-r--  1 jules jules   554 May  3 05:10 pubspec.yaml
+drwxrwxr-x  2 jules jules  4096 May  3 05:09 test
+-rw-rw-r--  1 jules jules   842 May  3 05:09 type4u_browser.iml
+drwxrwxr-x  3 jules jules  4096 May  3 05:09 web
+drwxrwxr-x  4 jules jules  4096 May  3 05:09 windows
